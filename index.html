@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>출생 국가 랜덤 뽑기</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="countries.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>2025년 출생 국가 랜덤 뽑기</h1>
+    <p class="sub">
+      Roll 버튼을 누르면 국가별 출생 인원수 비중으로 랜덤 추첨합니다.
+    </p>
+
+    <div class="button-group">
+      <button id="rollBtn">Roll</button>
+      <button id="topListBtn">상위 국가 리스트</button>
+    </div>
+
+    <section id="resultCard" class="result-card">
+        <div class="flag-box">
+            <img id="resultFlag" src="" alt="국기" />
+        </div>
+      <h2 id="resultCountry">Roll 버튼을 눌러 출생 국가를 뽑아보세요</h2>
+      <p>확률: <span id="resultPercent">-</span></p>
+      <p>출생 인원수: <span id="resultBirths">-</span></p>
+      <p id="resultDescription">2025년 기준 국가별 출생 인원수 비중으로 랜덤 추첨합니다.</p>
+    </section>
+
+    <section class="summary">
+      <p>전체 국가/지역 수: <span id="totalCountryCount">-</span></p>
+      <p>전체 출생 인원 합계: <span id="totalBirthsCount">-</span></p>
+      <p id="statusText">준비 중...</p>
+    </section>
+  </main>
+
+  <div id="topListModal" class="modal">
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>상위 50개국</h3>
+        <button id="closeModalBtn" class="close-btn">닫기</button>
+      </div>
+
+      <ul id="topCountryList" class="top-country-list"></ul>
+    </div>
+  </div>
+</body>
+</html>
